@@ -1,0 +1,11 @@
+{
+  "anchor_day": "2026-12-25",
+  "entries": 3768,
+  "first_seq": 7493,
+  "last_seq": 11260,
+  "chain_head": "30551ba6bb98a27f272a30c25418d51a7914f657a5af75c1c1d384ae6d8b091e",
+  "merkle_root": "6c5f7aa269313e04625b0aae711c8143bb664f899ac30d07cab99699f6bdfa0d",
+  "prev_anchor_hash": "8282f2d33ab12ae490f2a0894ca37789e44f9c8260bb8b53e0d8583131290fa6",
+  "anchor_hash": "5a7911cf5e43d57415a0196c4aefd51b23bbe30d590b8507237c1969e23f54d0",
+  "created_ts": "2026-12-26T00:08:35.621Z"
+}
